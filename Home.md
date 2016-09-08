@@ -15,7 +15,11 @@ Notes:
 * sequencing
 * flow control
 * retransmission
-* buffering
-* checksum
 
-
+### Characteristics of interprocess communication
+* to communicate, one process sends a message to a destination and another process at the destination receives the message
+* A queue is associated with each message destination
+* Sending processes cause messages to be added to remote queues
+* receiving processes remove messages from local queues
+* Communication between the sending and receiving processes may be either synchronous (blocking) or asynchronous(non-blocking)
+* The receive operation can have blocking and non-blocking variants
