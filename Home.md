@@ -2,7 +2,7 @@ Welcome to the CECS327 wiki!
 
 Notes:
 
-9/8/2016
+# 9/8/2016
 
 ## UDP features
 * It has a short header that includes the source and destination port numbers, a length field and a checksum
