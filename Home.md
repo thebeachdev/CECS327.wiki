@@ -23,3 +23,5 @@ Notes:
 * receiving processes remove messages from local queues
 * Communication between the sending and receiving processes may be either synchronous (blocking) or asynchronous(non-blocking)
 * The receive operation can have blocking and non-blocking variants
+
+[OSI Layers](https://bbcsulb.desire2learn.com/d2l/lp/documents/aFUJ2NrbfQIKr1ywTwKH3686283/12/4)
