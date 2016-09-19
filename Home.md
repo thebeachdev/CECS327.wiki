@@ -43,6 +43,18 @@ Notes:
 * The message can be collected from the queue by an outstanding or future invocation of receive on that socket.
 * Messages are discarded at the destination if no process already has a socket bound to the destination port
 
+### Synchronous Distributed Systems
+a synchronous distributed system to be one in which the following bounds are defined:
+* The time to execute each step of a process has known lower and upper bounds.
+* Each message transmitted over a channel is received within a known bounded time
+* Each process has a local clock whose drift rate from real time has a known bound
+
+### Asynchronous Distributed Systems
+Many distributed systems, such as the Internet, are very useful without being able to qualify as synchronous systems. Therefore we need an alternative model. An asynchronous distributed system is one in which there are no bounds on:
+* Process execution speeds — for example, one process step may take only a picosecond and another century; all that can be said is that each step may take an arbitrary long time.
+* Message transmission delays — for example, one message from process A to process B may be delivered in negligible time and another may take several years. In other words, a message may be received after an arbitrarily long time.
+* Clock drift rates — again, the drift rate oa clock is arbitrary.
+The asynchronous model allows no assumptions about the time intervals involved in any execution.  
 ### UDP client sends a message to the server and gets a reply
 
 ### ```import java.net.*;```
