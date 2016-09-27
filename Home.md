@@ -133,3 +133,8 @@ public class UDPServer {
 * When a process exits or fails, all of its sockets are eventually closed and any process attempting to communicate with it will discover that its connection has been broken
 * Failure model: TCP streams use checksums to detect and reject corrupt packets and sequence numbers to detect and reject duplicate packets. For the sake of the validity property, TCP streams use timeouts and retransmissions to deal with lost packets. TCP may declare a broken connection if packet loss passes a limit
 * Use of TCP: HTTP, FTP, Telnet, SMTP
+
+### Message Ques
+* Message queues provide a point-to-point service using the concept of a message queue as an indirection
+* The main use of such products is to achieve Enterprise Application Integration
+* They are also extensively used as the basis for commercial transaction processing systems
