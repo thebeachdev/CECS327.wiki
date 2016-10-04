@@ -140,3 +140,109 @@ public class UDPServer {
 * Message queues provide a point-to-point service using the concept of a message queue as an indirection
 * The main use of such products is to achieve Enterprise Application Integration
 * They are also extensively used as the basis for commercial transaction processing systems
+
+
+###Chapter 1: Characterization of Distributed Systems
+
+* Characteristics
+* Concurrency
+* No global clock
+* Independent failures
+* Motivation
+* Share resources
+* Examples
+* Challenges
+* Heterogeneity, Openness, Security, Scalability, Failure handling, Concurrency, Transparency
+
+
+###Chapter 2: Architectural Models
+
+* 4 questions to understand the fundamental building blocks of a distributed system
+* What are the entities that are communicating in the distributed system?
+* What communication paradigm is used?
+* What roles and responsibilities do they have in the overall architecture?
+* How are they mapped on to the physical distributed infrastructure?
+* Architectural patterns
+
+
+###Chapter 2: Fundamental models
+
+* Communication performance characteristics:
+* Latency, bandwidth, Jitter
+* Computer clocks and timing events
+* Synchronous and Asynchronous distributed systems
+* Failure Model
+* Fail-Stop
+* Crash
+* Omission
+* Send and Receive Omission
+* Arbitrary failures
+
+###Chapter 3: Networking and Internetworking
+
+* Network performance:
+* Latency
+* Data transfer rate
+* Message transmission time
+* The system bandwidth or throughput
+* Types of network (WAN, LAN, MAN, PAN, …)
+* Messages and Packets
+* Protocol layers
+* OSI model
+* TCP/IP
+* Routing
+
+
+###Chapter 3: Internetworks
+
+* Routers, Bridges, Hubs, Switches, Tunneling
+* Internet Protocols
+* TCP
+* UDP (User Datagram Protocol)
+* IP version 6
+
+
+###Chapter 4: Interprocess Communication
+
+* The characteristics of interprocess communication
+* Sockets and ports
+* UDP datagram communication
+* TCP stream communication
+* External data representation and marshalling
+* Extensible Markup Language (XML)
+* Multicast communication
+* Network virtualization: Overlay networks
+
+
+###Chapter 5: Remote invocation
+
+* Request-reply communication
+* RPC exchange protocols
+* Design issues for RPC
+* The object model and distributed object model
+* Java RMI
+
+
+###Chapter 6: Indirect Communication
+
+* Indirect communication
+* Space uncoupling
+* Time uncoupling
+* Group communication
+* Publish-subscribe systems
+* Message queues
+* Shared memory approaches
+* Tuple space communication
+
+
+###Chapter 7: Operating System support
+
+* Operative Systems
+* The operating system layer
+* Kernels
+* Processes and threads
+* Address space
+* Invocation performance
+* Asynchronous operation
+* Monolithic kernel and microkernel
+* Virtualization at the operating system level
